@@ -15,7 +15,7 @@
         <PackageVersion Include="Confluent.Kafka" Version="2.16.0" />
 
         <!-- AWS -->
-        <PackageVersion Include="AWSSDK.SQS" Version="4.0.100.22" />
+        <PackageVersion Include="AWSSDK.SQS" Version="4.1.0.2" />
 
         <!-- HTTP -->
         <PackageVersion Include="prometheus-net" Version="8.2.1" />

@@ -8,7 +8,7 @@
         <!-- Core -->
         <PackageVersion Include="Microsoft.Extensions.Logging" Version="11.0.1" />
         <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
-        <PackageVersion Include="Microsoft.Extensions.Diagnostics.HealthChecks" Version="11.0.0" />
+        <PackageVersion Include="Microsoft.Extensions.Diagnostics.HealthChecks" Version="11.0.1" />
         <PackageVersion Include="ValidDotNet" Version="0.3.0" />
 
         <!-- Kafka -->
